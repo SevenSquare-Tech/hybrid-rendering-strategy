@@ -9,6 +9,8 @@ in Flutter. It is useful when embedding native platform views (such as
 Google Maps or WebViews) inside a Flutter application while maintaining
 better compatibility with the Android view system.
 
+[Step-by-Step Guide to Implement a Hybrid Rendering Strategy in Flutter.](https://www.sevensquaretech.com/hybrid-rendering-strategy-in-flutter-with-code/)
+
 🚀 Features
 
 - Demonstrates Flutter Hybrid Composition
